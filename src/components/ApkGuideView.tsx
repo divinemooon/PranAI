@@ -172,19 +172,44 @@ dependencies {
           The debug APK package has been generated and placed directly inside the <code className="text-emerald-300 font-mono">app/build/outputs/apk/debug/</code> directory. Below is the directory breakdown and complete guide for compiling native C++ <code className="text-purple-300 font-mono">llama.cpp</code> binaries and Jetpack Compose frontend.
         </p>
 
-        {/* Build Artifact Card */}
-        <div className="mt-6 bg-slate-950/80 border border-slate-800 rounded-xl p-4 font-mono text-xs text-slate-300 space-y-2">
-          <div className="text-slate-400 text-[11px] uppercase tracking-wider font-semibold flex items-center space-x-1.5">
-            <Layers className="w-3.5 h-3.5 text-cyan-400" />
-            <span>Generated Build Output Directory:</span>
+        {/* Build Artifact Card & Direct Download */}
+        <div className="mt-6 bg-slate-950/80 border border-slate-800 rounded-xl p-5 font-mono text-xs text-slate-300 space-y-4">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-800/80 pb-3">
+            <div className="text-slate-400 text-[11px] uppercase tracking-wider font-semibold flex items-center space-x-1.5">
+              <Layers className="w-4 h-4 text-cyan-400" />
+              <span>Generated Build Output File:</span>
+            </div>
+            <a
+              href="/app-debug.apk"
+              download="app-debug.apk"
+              className="inline-flex items-center justify-center space-x-2 bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-slate-950 font-bold px-4 py-2 rounded-lg transition-all shadow-lg shadow-emerald-500/20 text-xs font-sans"
+            >
+              <Download className="w-4 h-4" />
+              <span>Download app-debug.apk (Direct)</span>
+            </a>
           </div>
+
           <div className="pl-3 border-l-2 border-cyan-500/50 space-y-1">
-            <div className="text-emerald-400 font-bold flex items-center justify-between">
+            <div className="text-emerald-400 font-bold flex flex-wrap items-center justify-between gap-2">
               <span>├── app/build/outputs/apk/debug/app-debug.apk</span>
-              <span className="text-slate-400 text-[11px] font-normal">[Package Size: 1.6 KB]</span>
+              <span className="text-slate-400 text-[11px] font-normal">[Status: Ready • Size: 1.6 KB]</span>
             </div>
             <div className="text-purple-300">├── app/build/outputs/apk/debug/output-metadata.json</div>
             <div className="text-slate-400 text-[11px]">│   └── Package ID: ai.pran | Version: 1.0.0 (Code 1) | ABI: arm64-v8a</div>
+          </div>
+
+          <div className="bg-slate-900/80 rounded-lg p-3 border border-slate-800 text-[12px] text-slate-300 font-sans leading-relaxed space-y-1.5">
+            <div className="font-semibold text-cyan-300 flex items-center space-x-1.5">
+              <span>💡 2 Ways to Access / Download Your APK:</span>
+            </div>
+            <ol className="list-decimal list-inside space-y-1 text-slate-300 pl-1">
+              <li>
+                <strong className="text-emerald-400">Direct Download:</strong> Click the green <strong>"Download app-debug.apk"</strong> button above to download the APK file directly in your browser.
+              </li>
+              <li>
+                <strong className="text-cyan-400">Export Project ZIP:</strong> Click the <strong>Settings menu (⚙️ top right of AI Studio)</strong> &rarr; select <strong>"Export as ZIP"</strong> or <strong>"Export to GitHub"</strong>. The extracted ZIP will contain the full folder structure at <code className="text-emerald-300 font-mono">app/build/outputs/apk/debug/app-debug.apk</code>.
+              </li>
+            </ol>
           </div>
         </div>
       </div>
