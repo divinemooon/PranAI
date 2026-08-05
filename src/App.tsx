@@ -8,6 +8,7 @@ import { InferenceFlowView } from './components/InferenceFlowView';
 import { ComposeUiView } from './components/ComposeUiView';
 import { MemoryThermalView } from './components/MemoryThermalView';
 import { LivePlayground } from './components/LivePlayground';
+import { ApkGuideView } from './components/ApkGuideView';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState<NavTab>('architecture');
@@ -26,6 +27,7 @@ export default function App() {
         {activeTab === 'compose' && <ComposeUiView />}
         {activeTab === 'memory-thermal' && <MemoryThermalView />}
         {activeTab === 'playground' && <LivePlayground />}
+        {activeTab === 'apk-guide' && <ApkGuideView />}
       </main>
 
       {/* Footer */}

@@ -24,7 +24,8 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, setActiveTab }) => {
     { id: 'inference', label: 'Inference & Flow', icon: <Workflow className="w-4 h-4" />, num: '4' },
     { id: 'compose', label: 'Compose UI', icon: <Layout className="w-4 h-4" />, num: '5' },
     { id: 'memory-thermal', label: 'RAM & Thermal', icon: <Zap className="w-4 h-4" />, num: '6' },
-    { id: 'playground', label: 'Live Sandbox', icon: <Play className="w-4 h-4" />, num: 'Demo' }
+    { id: 'playground', label: 'Live Sandbox', icon: <Play className="w-4 h-4" />, num: 'Demo' },
+    { id: 'apk-guide', label: 'Build APK Guide', icon: <Smartphone className="w-4 h-4" />, num: 'APK' }
   ];
 
   return (

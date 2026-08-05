@@ -5,7 +5,8 @@ export type NavTab =
   | 'inference' 
   | 'compose' 
   | 'memory-thermal'
-  | 'playground';
+  | 'playground'
+  | 'apk-guide';
 
 export interface TechStackItem {
   category: string;
